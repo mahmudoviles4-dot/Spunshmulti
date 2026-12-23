@@ -1,0 +1,6 @@
+{
+  "name": "IDIOT SQUAD: FRIENDS MAYHEM",
+  "description": "A chaotic 3D online multiplayer party game with ragdoll physics, 5 wild maps, 5 game modes, random disasters, funny items, and full character customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
